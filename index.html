@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mint SparkDucktopia</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #0f2027;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.2em;
+      margin: 20px 0 10px;
+      text-shadow: 0px 0px 10px rgba(255,255,255,0.6);
+    }
+
+    p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+
+    video {
+      max-width: 90%;
+      border-radius: 15px;
+      margin-bottom: 25px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.4);
+    }
+
+    /* tombol utama */
+    a.button-main {
+      display: inline-block;
+      padding: 15px 40px;
+      font-size: 1.4em;
+      color: #fff;
+      background: linear-gradient(90deg, #ff4b2b, #ff416c);
+      border-radius: 50px;
+      text-decoration: none;
+      margin: 10px;
+      box-shadow: 0 0 15px rgba(255, 65, 108, 0.6), 0 0 25px rgba(255, 75, 43, 0.4);
+      transition: all 0.3s ease-in-out;
+    }
+    a.button-main:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(255, 65, 108, 0.9), 0 0 45px rgba(255, 75, 43, 0.7);
+    }
+
+    /* tombol kecil */
+    .button-small {
+      display: inline-block;
+      padding: 10px 20px;
+      font-size: 1em;
+      color: #fff;
+      background: #333;
+      border-radius: 25px;
+      text-decoration: none;
+      margin: 5px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.2);
+      transition: all 0.3s;
+      cursor: pointer;
+    }
+    .button-small:hover {
+      background: #555;
+      transform: scale(1.1);
+    }
+
+    .button-group {
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <!-- video autoplay -->
+  <video autoplay loop muted playsinline>
+    <source src="video.mp4" type="video/mp4">
+    Browser tidak mendukung video.
+  </video>
+
+  <h1>🚀 SparkDucktopia Mint Date</h1>
+  <p>Mint Date: <strong>18 September 2025</strong></p>
+
+  <!-- tombol utama -->
+  <a href="https://x.com/SparkDucktopia" target="_blank" class="button-main">🔥 Mint Now 🔥</a>
+
+  <!-- tombol kecil yang tetap di halaman -->
+  <div class="button-group">
+    <a href="#" class="button-small">📷 Gallery</a>
+    <a href="#" class="button-small">🔄 Swap</a>
+  </div>
+</body>
+</html>
